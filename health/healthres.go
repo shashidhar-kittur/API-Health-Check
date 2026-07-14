@@ -33,7 +33,11 @@ func printtable(results...Result) {
 
 }
 
-func (r Result) resprint(){
-	printtable(r)
+func (r Result) singleres(){
+		printtable(r)
 }
+func allchecks(r... Result){
+	printtable(r...)
+}
+
 

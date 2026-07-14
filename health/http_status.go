@@ -53,6 +53,6 @@ func Httpstatus(url string) error {
 		Status:   status,
 	}
 
-	httpres.resprint()
+	httpres.singleres()
 	return nil
 }

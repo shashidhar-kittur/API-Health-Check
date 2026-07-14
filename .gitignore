@@ -1,0 +1,13 @@
+shapi
+shapi.exe
+*.exe
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+tmp/
+temp/
+# Ignoring test files for now
+health/*_test.go
+*_test.go
